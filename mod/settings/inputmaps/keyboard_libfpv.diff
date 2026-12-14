@@ -1,0 +1,14 @@
+{
+  "bindings":[
+    {"action":"libfpv_toggle", "control":"f7"},
+    {"action":"libfpv_overlay", "control":"f8"},
+    {"action":"libfpv_pilot", "control":"f"},
+    {"action":"libfpv_move_here", "control":"y"},
+    {"action":"libfpv_respawn", "control":"r"},
+    {"action":"libfpv_view", "control":"v"},
+    {"action":"libfpv_replay_pause", "control":"p"}
+  ],
+  "devicetype":"keyboard",
+  "name":"Keyboard",
+  "version":1
+}

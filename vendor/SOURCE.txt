@@ -1,0 +1,25 @@
+beamng-fpv build 7 (2026-12-05T18:13:29Z)
+beamng-fpv commit bf6fdaf4afdc2ea54705a733f5a17eda0ebfb292
+
+libfpv.dll, libfpv-server.exe, libfpv-fonts/ and libfpv-presets/ are libfpv
+1.5.1's split build, built from libfpv at commit 7cb4d68e392096cd84a5018b3f48f653f7529a1d:
+
+  https://github.com/hammerill/libfpv/tree/7cb4d68e392096cd84a5018b3f48f653f7529a1d
+
+with:
+
+  cmake -S libfpv -B build \
+    -DCMAKE_TOOLCHAIN_FILE=cmake/toolchains/mingw-w64-x86_64.cmake \
+    -DCMAKE_BUILD_TYPE=Release -DLIBFPV_SPLIT_PROCESS=ON -DLIBFPV_KAMIKAZE=ON -DLIBFPV_KAMIKAZE_PROMOTE=OFF -DLIBFPV_BUILD_TESTS=ON -DLIBFPV_BUILD_EXAMPLES=ON
+  cmake --build build --target fpv
+
+  x86_64-w64-mingw32-g++-posix (GCC) 13-posix
+  cmake version 3.28.3
+
+libfpv.dll is libfpv's client side, used under MIT (libfpv.LICENSE-MIT.txt).
+libfpv-server.exe (Betaflight and SimITL), the OSD fonts and the presets are
+GPL-3.0-or-later (libfpv.LICENSE.txt): their complete source is that commit,
+with its submodules.
+
+bngfpv_host.exe and the mod (mods/libfpv.zip) are beamng-fpv's own code,
+under MIT (LICENSE.txt).

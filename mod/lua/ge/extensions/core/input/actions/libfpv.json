@@ -1,0 +1,9 @@
+{
+"libfpv_toggle" :{"cat":"gameplay", "order": 90, "ctx": "tlua", "onDown" :"if libfpv_main then libfpv_main.actionLaunch() end", "title": "FPV drone: launch / put away", "desc": "Flies a libfpv quad, also during replay playback" },
+"libfpv_overlay" :{"cat":"gameplay", "order": 91, "ctx": "tlua", "onDown" :"if libfpv_main then libfpv_main.toggleOverlay() end", "title": "FPV drone: settings overlay", "desc": "Opens or closes libfpv's overlay: radio setup, drone, OSD" },
+"libfpv_pilot" :{"cat":"gameplay", "order": 92, "ctx": "tlua", "onDown" :"if libfpv_main then libfpv_main.actionPilot() end", "title": "FPV drone: back to the car", "desc": "Leaves the drone flying and puts the camera back on the pilot" },
+"libfpv_move_here" :{"cat":"gameplay", "order": 93, "ctx": "tlua", "onDown" :"if libfpv_main then libfpv_main.actionMoveHere() end", "title": "FPV drone: move here", "desc": "Moves the car (in a replay: the pilot) to the drone" },
+"libfpv_respawn" :{"cat":"gameplay", "order": 94, "ctx": "tlua", "onDown" :"if libfpv_main then libfpv_main.actionRespawn() end", "title": "FPV drone: respawn", "desc": "Respawns the drone at the launch point" },
+"libfpv_view" :{"cat":"gameplay", "order": 95, "ctx": "tlua", "onDown" :"if libfpv_main then libfpv_main.actionView() end", "title": "FPV drone: camera", "desc": "Cycles the drone camera: FPV, chase, line of sight" },
+"libfpv_replay_pause" :{"cat":"gameplay", "order": 96, "ctx": "tlua", "onDown" :"if libfpv_main then libfpv_main.actionReplayPause() end", "title": "FPV drone: replay play / pause", "desc": "Pauses or resumes a replay with a drone in it" }
+}
